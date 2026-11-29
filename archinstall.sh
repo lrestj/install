@@ -80,7 +80,7 @@ waybar wayland-protocols wlsunset \
 xdg-desktop-portal-gnome xwayland-satellite xournalpp \
 yazi zenity zip 
 
-cat << 'EOF'
+cat << EOF
 
 ###################################
 # Probíhá konfigurace $REPO ...   #
@@ -148,7 +148,7 @@ while true; do
         [Aa]* )
             echo -e "\nRestartuji..."
             sleep 1
-            sudo loginctl reboot ;;
+            sudo systemctl reboot ;;
         [Nn]* )
             exit 0;;
         * )
