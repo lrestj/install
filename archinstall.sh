@@ -67,14 +67,14 @@ cat << 'EOF'
 EOF
 sudo pacman -S --noconfirm \
 awesome-terminal-fonts baobab brightnessctl btop \
-cinnamon-translations cliphist evince \
+cinnamon-translations cliphist cups cups-pdf evince \
 fastfetch file-roller firewall-applet fish font-manager foot fzf \
 galculator gcolor3 glxinfo gparted gvfs gnome-characters \
 hplip jq less libreoffice-fresh-cs mako mpv nemo-fileroller \
 network-manager-applet niri nfs-utils nwg-look oniri \
 p7zip pacman-contrib pamixer papirus-icon-theme pavucontrol pdfarranger python-pyqt5 \
 qjackctl qt5-waylamd qt6ct rclone reflector \
-simple-scan swaybg swayidle swaylock \
+simple-scan swaybg swayidle swaylock system-config-printer \
 ttf-hack-nerd ttf-nerd-fonts-symbols udiskie unrar vlc \
 waybar wayland-protocols wlsunset \
 xdg-desktop-portal-gnome xed xwayland-satellite xournalpp \
@@ -133,6 +133,7 @@ sudo cp -rv /home/libor/.dotfiles/journald.conf.d /etc/systemd/
 cd $HOME
 mkdir -p Templates Stažené Dokumenty Hudba Videa
 echo vm.swappiness=10 | sudo tee /etc/sysctl.d/99-swappiness.conf
+sudo systemctl enable cups.service
 
 cat << 'EOF'
 
