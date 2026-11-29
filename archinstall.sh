@@ -66,11 +66,11 @@ cat << 'EOF'
 #################################
 EOF
 sudo pacman -S --noconfirm \
-awesome-terminal-fonts baobab brightnessctl btop \
+awesome-terminal-fonts baobab base-devel brightnessctl btop \
 cinnamon-translations cliphist cups cups-pdf evince \
 fastfetch file-roller firewall-applet fish font-manager foot fzf \
-galculator gcolor3 glxinfo gparted gvfs gnome-characters \
-hplip jq less libreoffice-fresh-cs mako mpv nemo-fileroller \
+galculator gcolor3 glxinfo gparted gtk3 gvfs gnome-characters \
+hplip jq less libreoffice-fresh-cs libxt mako mpv nemo-fileroller \
 network-manager-applet niri nfs-utils nwg-look oniri \
 p7zip pacman-contrib pamixer papirus-icon-theme pavucontrol pdfarranger python-pyqt5 \
 qjackctl qt5-waylamd qt6ct rclone reflector \
