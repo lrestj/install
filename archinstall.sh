@@ -73,7 +73,7 @@ galculator gcolor3 glxinfo gparted gtk3 gvfs gnome-themes-extra gnome-characters
 hplip inter-font jq less libreoffice-fresh-cs libxt mako mpv nemo-fileroller \
 network-manager-applet niri nfs-utils nwg-look oniri \
 p7zip pacman-contrib pamixer papirus-icon-theme pavucontrol pdfarranger python-pyqt5 \
-qjackctl qt5-wayland qt6ct rclone reflector \
+qjackctl qt5-wayland qt6ct rclone reflector rofi \
 simple-scan swaybg swayidle swaylock system-config-printer \
 ttf-hack-nerd ttf-nerd-fonts-symbols udiskie unrar vlc \
 waybar wayland-protocols wlsunset \
@@ -128,12 +128,12 @@ cat << 'EOF'
 #  Autologin & swappiness  #
 ############################
 EOF
-sudo cp -rf $HOME/.dotfiles/getty@tty1.service.d /etc/systemd/system/
-sudo cp -rv /home/libor/.dotfiles/journald.conf.d /etc/systemd/
+
+bash /home/libor/.local/bin/journaldMax
+bash /home/libor/.local/bin/autologinArch
 cd $HOME
 mkdir -p Templates Stažené Dokumenty Hudba Videa
 echo vm.swappiness=10 | sudo tee /etc/sysctl.d/99-swappiness.conf
-sudo systemctl enable cups.service
 
 cat << 'EOF'
 
