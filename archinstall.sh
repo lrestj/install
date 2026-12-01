@@ -73,7 +73,7 @@ galculator gcolor3 glxinfo gparted gtk3 gvfs gnome-themes-extra gnome-characters
 hplip inter-font jq less libreoffice-fresh-cs libxt mako mpv nemo-fileroller \
 network-manager-applet niri nfs-utils nwg-look oniri \
 p7zip pacman-contrib pamixer papirus-icon-theme pavucontrol pdfarranger python-pyqt5 \
-qjackctl qt5-wayland qt6ct rclone reflector rofi \
+qjackctl qt5-wayland qt6ct resvg rclone reflector rofi \
 simple-scan swaybg swayidle swaylock system-config-printer \
 ttf-hack-nerd ttf-nerd-fonts-symbols udiskie unrar vlc \
 waybar wayland-protocols wlsunset \
