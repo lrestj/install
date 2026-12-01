@@ -86,7 +86,7 @@ cat << EOF
 # Probíhá konfigurace $REPO ...   #
 ###################################
 EOF
-git clone --bare -b arch "https://github.com/lrestj/${REPO}.git" "$HOME/.cfg.git"
+git clone --bare -b archniri "https://github.com/lrestj/${REPO}.git" "$HOME/.cfg.git"
 CFG="git --git-dir=$HOME/.cfg.git/ --work-tree=$HOME"
 $CFG checkout -f
 
@@ -129,11 +129,11 @@ cat << 'EOF'
 ############################
 EOF
 
-bash /home/libor/.local/bin/journaldMax
-bash /home/libor/.local/bin/autologinArch
 cd $HOME
 mkdir -p Templates Stažené Dokumenty Hudba Videa
 echo vm.swappiness=10 | sudo tee /etc/sysctl.d/99-swappiness.conf
+sudo bash /home/libor/.local/bin/journaldMax
+sudo bash /home/libor/.local/bin/autologinArch
 
 cat << 'EOF'
 
