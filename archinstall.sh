@@ -135,6 +135,7 @@ echo vm.swappiness=10 | sudo tee /etc/sysctl.d/99-swappiness.conf
 sudo bash /home/libor/.local/bin/journaldMax
 sudo bash /home/libor/.local/bin/autologinArch
 bash /home/libor/.local/bin/yayinstall
+yay -S --noconfirm brave-bin
 
 cat << 'EOF'
 
