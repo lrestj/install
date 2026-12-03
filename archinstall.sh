@@ -77,7 +77,7 @@ awesome-terminal-fonts baobab base-devel brightnessctl btop \
 cinnamon-translations cliphist cups cups-pdf evince \
 fastfetch file-roller firewall-applet fish font-manager foot fzf \
 galculator gcolor3 glxinfo gparted gtk3 gvfs gnome-themes-extra gnome-characters \
-hplip inter-font jq less libreoffice-fresh-cs libxt mako mpv nemo-fileroller \
+hplip inter-font jq less libreoffice-fresh-cs libxt mako mate-polkit mpv nemo-fileroller \
 network-manager-applet niri nfs-utils nwg-look oniri \
 p7zip pacman-contrib pamixer papirus-icon-theme pavucontrol pdfarranger python-pyqt5 \
 qjackctl qt5-wayland qt6ct resvg rclone reflector rofi \
@@ -141,8 +141,8 @@ mkdir -p Templates Stažené Dokumenty Hudba Videa
 echo vm.swappiness=10 | sudo tee /etc/sysctl.d/99-swappiness.conf
 sudo bash /home/libor/.local/bin/journaldMax
 sudo bash /home/libor/.local/bin/autologinArch
-bash /home/libor/.local/bin/yayinstall
-yay -S --noconfirm brave-bin
+bash /home/libor/.local/bin/paruinstall
+yay -S --noconfirm brave-bin ttf-ms-fonts
 
 cat << 'EOF'
 
