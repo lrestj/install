@@ -142,7 +142,7 @@ echo vm.swappiness=10 | sudo tee /etc/sysctl.d/99-swappiness.conf
 sudo bash /home/libor/.local/bin/journaldMax
 sudo bash /home/libor/.local/bin/autologinArch
 bash /home/libor/.local/bin/paruinstall
-yay -S --noconfirm brave-bin ttf-ms-fonts
+paru -S --noconfirm brave-bin ttf-ms-fonts
 
 cat << 'EOF'
 
